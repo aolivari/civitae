@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Epilogue', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+
+  --color-primary: #3d6922;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #93c572;
+  --color-on-primary-container: #27520b;
+  --color-primary-fixed: #bdf199;
+
+  --color-secondary: #77574d;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fed3c7;
+  --color-on-secondary-container: #795950;
+
+  --color-tertiary: #a43c12;
+  --color-tertiary-container: #ff9e7c;
+  --color-on-tertiary-container: #842800;
+
+  --color-background: #fbf9f5;
+  --color-on-background: #1b1c1a;
+
+  --color-surface: #fbf9f5;
+  --color-surface-dim: #dbdad6;
+  --color-surface-container: #efeeea;
+  --color-surface-container-low: #f5f3ef;
+  --color-surface-container-high: #eae8e4;
+  --color-surface-container-highest: #e4e2de;
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #42493c;
+
+  --color-outline: #73796b;
+  --color-outline-variant: #c2c9b8;
+}
+
+/* Timeline Connector Dotted Line */
+.timeline-connector {
+  background-image: radial-gradient(circle, #77574d 1px, transparent 1px);
+  background-size: 1px 8px;
+  background-repeat: repeat-y;
+  width: 2px;
+}
+
+/* Glassmorphic Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c2c9b8;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #73796b;
+}
